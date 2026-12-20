@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "com.bianjingshu.calculator",
+    "restype": "quick_app",
+    "name": "源计算器",
+    "description": "简便的计算器（试用版只有部分功能）\n    特调图标大小与字体和操作逻辑\n        确保     简单·高效·易用\n                  价格1.99",
+    "preview": [
+      "media/1000013426.webp",
+      "media/1000013428.webp",
+      "media/1000013425.png"
+    ],
+    "icon": "media/1000013435.webp",
+    "cover": "media/1000013436.webp",
+    "author": [
+      {
+        "name": "en3076",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.2.3",
+      "file_name": "downloads/com.bianjingshu.calculator.release.1.2.3.rpk",
+      "versionCode": 6
+    },
+    "xmb9p": {
+      "version": "1.2.3",
+      "file_name": "downloads/com.bianjingshu.calculator.release.1.2.3(1).rpk",
+      "versionCode": 6
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
